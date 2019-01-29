@@ -118,7 +118,7 @@ Higher contrast images tend to produce better results. Images with a lot of yell
 
 If you use an image and get a muddy result, try increasing the contrast in an image editor, or converting it to black and white ahead of time with more specific color mixing options than what this script can provide.
 
-As an example of using full-color images, I've converted the image (used under a CC0 license) located at [https://stocksnap.io/photo/8QNYADRPNH (https://stocksnap.io/photo/8QNYADRPNH)] into grayscale, red, and yellow examples:
+As an example of using full-color images, I've converted the image (used under a CC0 license) located at [https://stocksnap.io/photo/8QNYADRPNH](https://stocksnap.io/photo/8QNYADRPNH) into grayscale, red, and yellow examples:
 
 [[images/stock_photo_grayscale.png|Stock photo converted to grayscale]]
 
