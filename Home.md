@@ -28,23 +28,33 @@ A "date box" is added to the image showing today's date. The default behavior is
 
 `--date-location topleft`
 
+***
+
 [[/images/location_topright.png|Datebox in the upper right]]
 
 `--date-location topright`
+
+***
 
 [[/images/location_bottomright.png|Datebox in lower right]]
 
 `--date-location bottomright` or with no `--date-location` argument.
 
+***
+
 [[/images/location_bottomleft.png|Datebox in the lower left]]
 
 `--date-location bottomleft`
+
+***
 
 There are two additional modes to place the date box. The `detect` mode searches for the _first_ instance (as measured from left to right, then top to bottom) of a solid blue pixel (0, 0, 255) or (0, 0, 255, 255) in RGBA mode. It will place the date box's upper left corner on that pixel. When you are preparing images, you can place a blue pixel to decide where to place the date box. It is also important to note that this pixel may not be found if the image had to be shrunk down due to it being too large, or if the image is saved in .jpg format due to compression.
 
 [[/images/location_detect.png|Datebox placed where it detected the blue pixel]]
 
 `--date-location detect`
+
+***
 
 If you know the image coordinates for the date box but don't want to add the blue pixel, you can also simply pass the coordinates as arguments with `--date-location manual --date-coords x y`. Note that there are no commas or parentheses around the coordinates. 0, 0 is the upper left of the image, and moves to the right as X increases and moves down as Y increases. In the below image, the date box was placed at (38, 128).
 
@@ -60,11 +70,15 @@ The image provided to the display _must_ be in the correct size. Anything larger
 
 `--letterbox-color black` or no argument given
 
+***
+
 [[/images/letterbox_white.png|Image has no visible border]]
 
 `--leterbox-color white`
 
 Although a border was added, because the background on the image is white already, it hides the fact that a border was added.
+
+***
 
 [[/images/letterbox_red.png|Image has red pillarbox around the sides]]
 
@@ -82,9 +96,13 @@ By default, a black border is added around the date box for clarity, but this ca
 
 Default mode. No additional arguments were given.
 
+***
+
 [[/images/no_border.png|Image where the datebox has no border]]
 
 `--no-border`
+
+***
 
 ### Margin size
 
@@ -94,9 +112,13 @@ By default, a 5 pixel margin placed around the text in the date box. The size ca
 
 `--margin 0`
 
+***
+
 [[/images/margin_5.png|The datebox with a 5 pixel margin]]
 
 `--margin 5` or with no `--margin` argument given.
+
+***
 
 [[/images/margin_20.png|The datebox with a large 20 pixel margin]]
 
@@ -124,9 +146,13 @@ As an example of using full-color images, I've converted the image (used under a
 
 `--image stock_photo.png`
 
+***
+
 [[images/stock_photo_red.png|Stock photo converted to red screen]]
 
 `--image stock_photo.png --red`
+
+***
 
 [[images/stock_photo_yellow.png|Stock photo converted to yellow screen]]
 
