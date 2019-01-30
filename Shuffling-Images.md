@@ -1,0 +1,1 @@
+# Shuffling images for a random image each day
