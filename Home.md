@@ -141,3 +141,7 @@ The script only comes with one font, but additional fonts can be installed into 
 `--font Roboto-Italic.ttf` (after the font Roboto-Italic.ttf was installed into **/fonts/**)
 
 [[/images/font_roboto.png|The datebox with the Roboto Italic font]]
+
+### Holiday-File
+
+A text file containing a list of holidays can be supplied. This will add a line below the date in the date box listing the holiday. The text file should be supplied with `--holiday-file name_of_file.txt`. One text file is supplied with the program under the name `example-holidays.txt`, which is a list of 2019 US holidays. For more information on making your own holidays file, please see [Holiday Files](https://github.com/ben-etc/rpi-dailycal/wiki/Holiday_Files).
