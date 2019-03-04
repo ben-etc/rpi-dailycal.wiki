@@ -146,3 +146,6 @@ The script only comes with one font, but additional fonts can be installed into 
 
 A text file containing a list of holidays can be supplied. This will add a line below the date in the date box listing the holiday. The text file should be supplied with `--holiday-file name_of_file.txt`. One text file is supplied with the program under the name `example-holidays.txt`, which is a list of 2019 US holidays. For more information on making your own holidays file, please see [Holiday Files](https://github.com/ben-etc/rpi-dailycal/wiki/Holiday-Files).
 
+### Language
+
+New in version 1.3+, multiple language support has been added. Languages are stored in additional .py files in the `localization/` folder and is currently shipped with English, Spanish, French, and German. These can be used by adding the `--language` argument and the two-letter country code, e.g. `--language fr`. See [Additional Languages](https://github.com/ben-etc/rpi-dailycal/wiki/Additional-Languages) for more information. The default language is English. Additionally, if you attempt to pass an argument for a language that is not installed, the script is hard-coded with English names and will run with English as a fallback.
